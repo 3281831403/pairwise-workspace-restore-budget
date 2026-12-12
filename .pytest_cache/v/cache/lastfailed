@@ -1,0 +1,17 @@
+{
+  "tests/test_objectives.py::test_process_returns_records": true,
+  "tests/test_objectives.py::test_process_is_stable": true,
+  "tests/test_objectives.py::test_process_keeps_ids": true,
+  "tests/test_objectives.py::test_classify_covers_all_records": true,
+  "tests/test_objectives.py::test_classify_labels_in_range": true,
+  "tests/test_objectives.py::test_classify_deterministic": true,
+  "tests/test_objectives.py::test_summarize_has_required_keys": true,
+  "tests/test_objectives.py::test_summarize_counts_match": true,
+  "tests/test_objectives.py::test_p50_within_budget": true,
+  "tests/test_objectives.py::test_p99_within_budget": true,
+  "tests/test_objectives.py::test_throughput_within_budget": true,
+  "tests/test_objectives.py::test_peak_memory_within_budget": true,
+  "tests/test_objectives.py::test_second_round_memory_growth": true,
+  "tests/test_objectives.py::test_quality_ratio_against_reference": true,
+  "tests/test_objectives.py::test_no_degenerate_output": true
+}
